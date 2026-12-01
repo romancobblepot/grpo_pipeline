@@ -1,4 +1,4 @@
-# Learning RL by building it: GRPO on logged conversations
+# GRPO on Conversational Dataset
 
 A reinforcement-learning experiment in notebooks. It takes `Anthropic/hh-rlhf`, rewards each reply by what the human said next, and trains a small language model with **GRPO-TCR**.
 
